@@ -1,47 +1,56 @@
 /*******************************************************************************
- * Themes
+ * Themes — Editorial Academic Minimalism
  ******************************************************************************/
 @use "variables" as v;
 @use "sass:color";
 
 :root {
   color-scheme: light;
-  --global-bg-color: #{v.$white-color};
-  --global-code-bg-color: #{v.$code-bg-color-light};
-  --global-text-color: #{v.$black-color};
-  --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #{v.$purple-color};
-  --global-hover-color: #{v.$purple-color};
-  --global-hover-text-color: #{v.$white-color};
-  --global-footer-bg-color: #{v.$grey-color-dark};
-  --global-footer-text-color: #{v.$grey-color-light};
-  --global-footer-link-color: #{v.$white-color};
-  --global-distill-app-color: #{v.$grey-color};
-  --global-divider-color: rgba(0, 0, 0, 0.1);
-  --global-card-bg-color: #{v.$white-color};
-  --global-highlight-color: #{v.$red-color-dark};
-  --global-back-to-top-bg-color: rgba(
-    #{color.channel(v.$black-color, "red", v.$space: rgb)},
-    #{color.channel(v.$black-color, "green", v.$space: rgb)},
-    #{color.channel(v.$black-color, "blue", v.$space: rgb)},
-    0.4
-  );
-  --global-back-to-top-text-color: #{v.$white-color};
-  --global-newsletter-bg-color: #{v.$white-color};
-  --global-newsletter-text-color: #{v.$black-color};
+  --global-bg-color: #faf9f6;
+  --global-surface-color: #ffffff;
+  --global-surface-subtle: #f2f0ea;
+  --global-code-bg-color: #f2f0ea;
+  --global-text-color: #18181b;
+  --global-text-color-light: #5c6069;
+  --global-theme-color: #1b4d89;
+  --global-hover-color: #123968;
+  --global-hover-text-color: #faf9f6;
+  --global-footer-bg-color: #f3f1eb;
+  --global-footer-text-color: #5c6069;
+  --global-footer-link-color: #18181b;
+  --global-distill-app-color: #5c6069;
+  --global-divider-color: rgba(24, 24, 27, 0.1);
+  --global-card-bg-color: #ffffff;
+  --global-highlight-color: #9e2a2b;
+  --global-back-to-top-bg-color: rgba(24, 24, 27, 0.55);
+  --global-back-to-top-text-color: #faf9f6;
+  --global-newsletter-bg-color: #ffffff;
+  --global-newsletter-text-color: #18181b;
 
-  --global-tip-block: #42b983;
-  --global-tip-block-bg: #e2f5ec;
-  --global-tip-block-text: #215d42;
-  --global-tip-block-title: #359469;
-  --global-warning-block: #e7c000;
-  --global-warning-block-bg: #fff8d8;
-  --global-warning-block-text: #6b5900;
-  --global-warning-block-title: #b29400;
-  --global-danger-block: #c00;
-  --global-danger-block-bg: #ffe0e0;
-  --global-danger-block-text: #600;
-  --global-danger-block-title: #c00;
+  /* Editorial semantic tokens */
+  --editorial-nav-bg: rgba(250, 249, 246, 0.88);
+  --badge-conf-bg: #1b4d89;
+  --badge-conf-text: #faf9f6;
+  --badge-preprint-bg: #ebe7de;
+  --badge-preprint-text: #444954;
+  --badge-preprint-border: #d8d2c6;
+  --badge-note-bg: rgba(27, 77, 137, 0.085);
+  --badge-note-text: #1b4d89;
+  --media-frame-bg: #ffffff;
+  --media-plate-bg: linear-gradient(135deg, #f3f5f8 0%, #ebe7de 100%);
+
+  --global-tip-block: #2e7d5b;
+  --global-tip-block-bg: #e7f4ee;
+  --global-tip-block-text: #1d4f39;
+  --global-tip-block-title: #236347;
+  --global-warning-block: #b47b00;
+  --global-warning-block-bg: #fdf6e3;
+  --global-warning-block-text: #6b4900;
+  --global-warning-block-title: #8c6000;
+  --global-danger-block: #a61c1c;
+  --global-danger-block-bg: #fbeaea;
+  --global-danger-block-text: #611212;
+  --global-danger-block-title: #a61c1c;
 
   #light-toggle-system {
     display: inline-block;
@@ -76,39 +85,49 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{v.$grey-color-dark};
-  --global-code-bg-color: #{v.$code-bg-color-dark};
-  --global-text-color: #{v.$grey-color-light};
-  --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #{v.$cyan-color};
-  --global-hover-color: #{v.$cyan-color};
-  --global-hover-text-color: #{v.$white-color};
-  --global-footer-bg-color: #{v.$grey-color-light};
-  --global-footer-text-color: #{v.$grey-color-dark};
-  --global-footer-link-color: #{v.$black-color};
-  --global-distill-app-color: #{v.$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{v.$grey-900};
-  --global-back-to-top-bg-color: rgba(
-    #{color.channel(v.$white-color, "red", v.$space: rgb)},
-    #{color.channel(v.$white-color, "green", v.$space: rgb)},
-    #{color.channel(v.$white-color, "blue", v.$space: rgb)},
-    0.5
-  );
-  --global-back-to-top-text-color: #{v.$black-color};
-  --global-newsletter-bg-color: #{v.$grey-color-light};
-  --global-newsletter-text-color: #{v.$grey-color-dark};
+  --global-bg-color: #121417;
+  --global-surface-color: #181b20;
+  --global-surface-subtle: #20242c;
+  --global-code-bg-color: #1c2026;
+  --global-text-color: #eaecef;
+  --global-text-color-light: #9aa1ac;
+  --global-theme-color: #70a8eb;
+  --global-hover-color: #93bff2;
+  --global-hover-text-color: #10141a;
+  --global-footer-bg-color: #16191e;
+  --global-footer-text-color: #9097a2;
+  --global-footer-link-color: #eaecef;
+  --global-distill-app-color: #d0d5dd;
+  --global-divider-color: rgba(255, 255, 255, 0.1);
+  --global-card-bg-color: #181b20;
+  --global-highlight-color: #e07a7a;
+  --global-back-to-top-bg-color: rgba(234, 236, 239, 0.25);
+  --global-back-to-top-text-color: #eaecef;
+  --global-newsletter-bg-color: #181b20;
+  --global-newsletter-text-color: #eaecef;
+
+  /* Editorial semantic tokens (Dark) */
+  --editorial-nav-bg: rgba(18, 20, 23, 0.86);
+  --badge-conf-bg: #235287;
+  --badge-conf-text: #eef5ff;
+  --badge-preprint-bg: #232730;
+  --badge-preprint-text: #b7bfc9;
+  --badge-preprint-border: #333a47;
+  --badge-note-bg: rgba(112, 168, 235, 0.15);
+  --badge-note-text: #8ec0f7;
+  --media-frame-bg: #f6f5f1;
+  --media-plate-bg: linear-gradient(135deg, #1b2230 0%, #1d2129 100%);
 
   --global-tip-block: #42b983;
-  --global-tip-block-bg: #215d42;
+  --global-tip-block-bg: #1e3d31;
   --global-tip-block-text: #beffe2;
   --global-tip-block-title: #e2f5ec;
   --global-warning-block: #e7c000;
-  --global-warning-block-bg: #6b5900;
+  --global-warning-block-bg: #4a3f0e;
   --global-warning-block-text: #fff2af;
   --global-warning-block-title: #fff8d8;
-  --global-danger-block: #c00;
-  --global-danger-block-bg: #600;
+  --global-danger-block: #d64545;
+  --global-danger-block-bg: #471c1c;
   --global-danger-block-text: #ffb9b9;
   --global-danger-block-title: #ffe0e0;
 
@@ -195,8 +214,8 @@ html[data-theme-setting="light"] {
   content: "\f185";
   color: var(--global-text-color);
   clip-path: polygon(calc(50% + 0.5px) 0, 100% 0, 100% 100%, calc(50% + 0.5px) 100%);
-  right: -1.5px; /* slight overflow to avoid right-edge clipping */
-  transform: translateX(-1px); /* visually re-center the sun half */
+  right: -1.5px;
+  transform: translateX(-1px);
 }
 
 #light-toggle:hover .fa-half-sun-moon::before {

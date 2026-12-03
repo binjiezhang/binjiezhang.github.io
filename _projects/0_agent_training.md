@@ -6,6 +6,10 @@ description:
   evaluation.
 importance: 7
 category: agent systems
+plate_num: "07"
+plate_eyebrow: "TIKTOK SEARCH · AGENT SYSTEMS"
+plate_title: "Agent Model Training"
+plate_sub: "Faithful trajectories & RL / OPD"
 related_publications: false
 ---
 

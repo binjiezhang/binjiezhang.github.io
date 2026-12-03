@@ -6,10 +6,24 @@
           include figure.liquid
           loading="eager"
           path=project.img
-          sizes = "250px"
+          sizes = "320px"
           alt="project thumbnail"
           class="card-img-top"
         %}
+      {% elsif project.plate_num %}
+        <div class="project-card-plate">
+          <div>
+            <div class="plate-eyebrow">{{ project.plate_eyebrow | default: 'AGENT SYSTEMS' }}</div>
+            <div class="plate-num">{{ project.plate_num }}</div>
+          </div>
+          <div>
+            <div class="plate-label">{{ project.plate_title | default: project.title }}</div>
+            {% if project.plate_sub %}
+              <div class="plate-sub">{{ project.plate_sub }}</div>
+            {% endif %}
+            <div class="plate-rule"></div>
+          </div>
+        </div>
       {% endif %}
       <div class="card-body">
         <h2 class="card-title">{{ project.title }}</h2>

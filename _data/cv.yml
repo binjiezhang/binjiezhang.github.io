@@ -5,12 +5,13 @@ cv:
   location: Singapore
   image: ""
   summary:
-    Fourth-year Ph.D. candidate at Show Lab, National University of Singapore,
-    advised by Prof. Mike Zheng Shou. Research focuses on LLM agents, multimodal understanding,
-    and continual / compatible learning. Four first-author or co-first-author conference
-    papers at ICLR, IJCAI, AAAI, and ECCV; three production agent systems delivered
-    at TikTok Shop within five months. Currently working on Agentic Search at TikTok
-    Search.
+    Ph.D. candidate at Show Lab, National University of Singapore (expected 2027),
+    advised by Prof. Mike Zheng Shou. Research focuses on LLM agents, multimodal
+    reasoning, and continual / compatible learning. Five first-author
+    conference papers at AAAI 2027, ECCV 2026, AAAI 2023, IJCAI 2022 (Long Oral),
+    and ICLR 2022, plus three first-author arXiv preprints (RELAY, PRFT, TaCA). Led three production
+    agent systems at TikTok Shop within five months; currently working on Agentic
+    Search at TikTok Search.
   social_networks:
     - network: GitHub
       username: binjiezhang
@@ -22,12 +23,12 @@ cv:
         area: Computer Science
         studyType: Ph.D.
         start_date: "2023-01-01"
-        end_date: "2027-01-01"
+        end_date: "2027"
         highlights:
           - Advisor - Prof. Mike Zheng Shou (Show Lab).
-          - Research on LLM agents, multimodal understanding, and continual / compatible
+          - Research on LLM agents, multimodal reasoning, and continual / compatible
             learning.
-          - Expected completion - January 2027.
+          - Expected completion - 2027.
       - institution: Tsinghua University (THU)
         location: Beijing, China
         url: https://www.tsinghua.edu.cn/
@@ -92,15 +93,17 @@ cv:
         start_date: "2023-01-01"
         end_date: Present
         summary:
-          Research on grounded agent recovery, reliable supervision, evolving
-          state, and continual model adaptation.
+          Research on agent post-training, grounded error recovery, multimodal
+          reasoning, and continual / compatible adaptation.
         highlights:
-          - ReGRPO - grounded reflection and corrective tool use; accepted at ECCV 2026.
-          - SGRC, StateTrackBench, and PathComp - first-author submissions under review
-            at ICLR 2027.
-          - POU-OPD - first-author submission under review at AAAI.
-          - Four first-author or co-first-author conference papers across ICLR, IJCAI,
-            AAAI, and ECCV; TaCA is an additional preprint.
+          - POU-OPD - prospective update utility for on-policy distillation of coding
+            agents; accepted at AAAI 2027.
+          - ReGRPO - grounded reflection and corrective tool use for multimodal agents;
+            accepted at ECCV 2026.
+          - RELAY & PRFT - readout-driven early stopping / visual relay and prefix
+            rejection fine-tuning for multimodal reasoning (arXiv 2026).
+          - Five first-author conference papers across AAAI (×2),
+            ECCV, IJCAI (Long Oral), and ICLR, plus three first-author arXiv preprints.
       - company: Tencent ARC Lab - Compatible Representation Learning
         position: AI Research Intern
         location: Shenzhen, China
@@ -110,7 +113,7 @@ cv:
           Backward-compatible representation learning and model upgrades for
           large-scale image and video retrieval systems.
         highlights:
-          - First-author / co-first-author work at ICLR 2022, IJCAI 2022 (long oral),
+          - First-author work at ICLR 2022, IJCAI 2022 (Long Oral),
             and AAAI 2023, plus the TaCA preprint.
           - Designed compatible model upgrades that accelerate production hot updates
             and reduce feature-refresh cost for image and video retrieval.
@@ -128,7 +131,7 @@ cv:
           large-scale video-language datasets; built the PyTorch data / training / evaluation
           codebase for the group's multi-modal research.
     Academic Interests:
-      - name: LLM Agents
+      - name: LLM Agents & Post-Training
         keywords:
           - agent harnesses
           - tool use
@@ -136,16 +139,16 @@ cv:
           - grounded reflection
           - self-evolution
           - on-policy distillation
-      - name: Multimodal Understanding
+      - name: Multimodal Reasoning & Understanding
         keywords:
           - vision-language models
+          - multimodal multi-agent reasoning
+          - reasoning distillation
           - video understanding
-          - multimodal reasoning
       - name: Continual and Compatible Learning
         keywords:
           - backward-compatible retrieval
           - hot-refresh model upgrades
-          - persistent VLA anchors
           - task-agnostic adapters
     Awards:
       - title: Tencent Technology Breakthrough Award
@@ -170,8 +173,8 @@ cv:
     Skills:
       - name: Research Areas
         keywords:
-          - LLM agents (harness / memory / tool use / RL)
-          - multimodal understanding
+          - LLM agents (harness / memory / tool use / RL / OPD)
+          - multimodal reasoning and understanding
           - continual and compatible learning
           - agent data and evaluation
       - name: Languages and Tools
@@ -199,27 +202,45 @@ cv:
     Academic Service:
       - bullet: "**Reviewer:** ECCV, ICCV, CVPR, ICLR, AAAI, IJCAI."
     Publications:
+      - title:
+          Keep or Reset? Measuring Update Utility for On-Policy Distillation of
+          Coding Agents
+        publisher: AAAI 2027 (accepted)
+        date: "2027"
+        summary: First author. Prospective operator utility for on-policy distillation of coding agents (POU-OPD).
       - title: "ReGRPO: Reflection-Augmented Policy Optimization for Tool-Using Agents"
-        publisher: ECCV 2026 (accepted)
+        publisher: ECCV 2026
         date: "2026"
         url: https://arxiv.org/abs/2606.31392
         summary: First author. Grounded reflection and corrective tool use.
       - title:
+          "RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning"
+        publisher: arXiv:2611.37149, 2026
+        date: "2026"
+        url: https://arxiv.org/abs/2611.37149
+        summary: First author. Readout-driven early stopping and context-reset visual relay for multimodal multi-agent reasoning.
+      - title:
+          "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation"
+        publisher: arXiv:2611.37223, 2026
+        date: "2026"
+        url: https://arxiv.org/abs/2611.37223
+        summary: First author. Prefix-supervised post-training for multimodal reasoning distillation.
+      - title: "Darwinian Model Upgrades: Model Evolving with Selective Compatibility"
+        publisher: AAAI 2023
+        date: "2023"
+        url: https://ojs.aaai.org/index.php/AAAI/article/view/25447
+        summary: First author. Selective backward compatibility and forward adaptation.
+      - title:
           "TaCA: Upgrading Your Visual Foundation Model with Task-agnostic Compatible
           Adapter"
-        publisher: arXiv preprint, 2023
+        publisher: arXiv:2306.12642, 2023
         date: "2023"
         url: https://arxiv.org/abs/2306.12642
         summary:
           First author. Preserve downstream interfaces during visual backbone
           upgrades.
-      - title: "Darwinian Model Upgrades: Model Evolving with Selective Compatibility"
-        publisher: AAAI 2023
-        date: "2023"
-        url: https://ojs.aaai.org/index.php/AAAI/article/view/25447
-        summary: Co-first author. Selective backward compatibility and forward adaptation.
       - title: Towards Universal Backward-Compatible Representation Learning
-        publisher: IJCAI 2022 (long oral)
+        publisher: IJCAI 2022 (Long Oral)
         date: "2022"
         url: https://arxiv.org/abs/2203.01583
         summary:
@@ -232,24 +253,4 @@ cv:
         date: "2022"
         url: https://openreview.net/forum?id=HTp-6yLGGX
         summary: First author. Incremental gallery refresh with compatible model upgrades.
-      - title: Selective Partition Repair for Group-Relative Policy Optimization
-        publisher: Under review at ICLR 2027
-        date: "2026"
-        summary: First-author submission (SGRC).
-      - title:
-          "StateTrackBench: Executable Trajectories for Locating Where Language
-          Models Lose Track of Evolving State"
-        publisher: Under review at ICLR 2027
-        date: "2026"
-        summary: First-author submission.
-      - title: "Path Compatibility: Persistent Anchors for Continual VLA Fine-Tuning"
-        publisher: Under review at ICLR 2027
-        date: "2026"
-        summary: First-author submission (PathComp).
-      - title:
-          Keep or Reset? Measuring Update Utility for On-Policy Distillation of
-          Coding Agents
-        publisher: Under review at AAAI
-        date: "2026"
-        summary: First-author submission (POU-OPD).
   website: https://binjiezhang.github.io/

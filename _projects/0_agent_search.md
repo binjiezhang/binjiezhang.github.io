@@ -4,6 +4,10 @@ title: Agentic Search — Policy Iteration
 description: Scenario-aware policies and evidence-driven iteration for search agents.
 importance: 6
 category: agent systems
+plate_num: "06"
+plate_eyebrow: "TIKTOK SEARCH · AGENT SYSTEMS"
+plate_title: "Agentic Search"
+plate_sub: "Scenario-aware policy iteration"
 related_publications: false
 ---
 

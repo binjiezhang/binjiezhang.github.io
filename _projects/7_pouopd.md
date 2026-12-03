@@ -1,18 +1,17 @@
 ---
 layout: page
-title: POU-OPD — Update Utility
-description:
-  Measuring whether keeping or resetting executable state provides useful
-  supervision.
-importance: 7
+title: POU-OPD — Update Utility for Coding Agents
+description: Prospective operator utility for on-policy distillation of coding agents; AAAI 2027.
+img: assets/img/publication_preview/pou_opd.png
+importance: 1
 category: research
 related_publications: false
 ---
 
-**Keep or Reset? Measuring Update Utility for On-Policy Distillation of Coding Agents**. **Under review at AAAI.**
+**Keep or Reset? Measuring Update Utility for On-Policy Distillation of Coding Agents (POU-OPD)**. **Accepted at AAAI 2027; first author.**
 
-- Construct paired Keep / Reset supervision from the same student-reached state.
-- Compare matched temporary student updates using executable checks.
-- Restore the base snapshot before committing one utility-weighted update, or skip when neither branch helps.
+- Collect paired **Keep** and **Reset** batches from each student-reached executable state block.
+- Apply matched temporary updates from one shared base training snapshot and evaluate their functional gains on shared executable checks.
+- Restore the snapshot and either commit one utility-weighted update or skip the block when neither prospective utility is positive.
 
-The contribution is local, checkpoint-dependent measurement of post-update learning utility. It does not change the deployment policy.
+POU-OPD outperforms matched hard-selection controls by +5.36 TGC points on AppWorld Test-Normal and +5.04 on Test-Challenge while leaving the deployment policy unchanged.

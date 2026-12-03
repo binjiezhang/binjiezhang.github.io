@@ -1,74 +1,132 @@
 ---
 layout: default
 ---
-<div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
+<div class="post editorial-about">
+  <section class="editorial-hero">
+    <div class="hero-main">
+      <header class="post-header">
+        <h1 class="post-title">
+          {% if site.title == 'blank' %}
+            <span class="name-primary">{{ site.first_name }}</span> {{ site.middle_name }}
+            {{ site.last_name }}
+          {% else %}
+            {{ site.title }}
+          {% endif %}
+        </h1>
+        <p class="desc">{{ page.subtitle }}</p>
+      </header>
 
-  <article>
+      {% if page.research_focus %}
+        <div class="hero-focus-tags" aria-label="Research focus">
+          {% for topic in page.research_focus %}
+            <span class="focus-tag">{{ topic }}</span>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      <div class="hero-actions">
+        {% if site.data.socials.cv_pdf %}
+          <a class="hero-pill hero-pill-primary" href="{{ site.data.socials.cv_pdf | relative_url }}" target="_blank" rel="noopener noreferrer">
+            <i class="fa-regular fa-file-pdf"></i>
+            <span>CV (PDF)</span>
+          </a>
+        {% endif %}
+        {% if site.data.socials.scholar_userid %}
+          <a
+            class="hero-pill"
+            href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="ai ai-google-scholar"></i>
+            <span>Google Scholar</span>
+          </a>
+        {% endif %}
+        {% if site.data.socials.github_username %}
+          <a
+            class="hero-pill"
+            href="https://github.com/{{ site.data.socials.github_username }}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+          </a>
+        {% endif %}
+        {% if site.data.socials.email %}
+          <a class="hero-pill" href="mailto:{{ site.data.socials.email }}">
+            <i class="fa-regular fa-envelope"></i>
+            <span>{{ site.data.socials.email }}</span>
+          </a>
+        {% endif %}
+      </div>
+
+      <div class="editorial-bio">{{ content }}</div>
+    </div>
+
     {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
+      <aside class="hero-profile">
         {% if page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
           {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
+            {% assign profile_image_class = 'img-fluid rounded-circle hero-portrait' %}
           {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
+            {% assign profile_image_class = 'img-fluid hero-portrait' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
+          {% capture sizes %}(min-width: {{ site.max_width }}) 220px, (min-width: 576px) 220px, 180px{% endcapture %}
           {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Portrait of Binjie Zhang"
             cache_bust=true
           %}
         {% endif %}
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
-      </div>
+      </aside>
     {% endif %}
+  </section>
 
-    <div class="clearfix">{{ content }}</div>
-
+  <article>
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-      </h2>
-      {% include news.liquid limit=true %}
+      <section class="editorial-section">
+        <div class="section-heading">
+          <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
+          <a class="section-more" href="{{ '/news/' | relative_url }}">All updates &rarr;</a>
+        </div>
+        {% include news.liquid limit=true %}
+      </section>
     {% endif %}
 
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
-      </h2>
-      {% include latest_posts.liquid %}
+      <section class="editorial-section">
+        <div class="section-heading">
+          <h2><a href="{{ '/blog/' | relative_url }}">Latest Posts</a></h2>
+          <a class="section-more" href="{{ '/blog/' | relative_url }}">All posts &rarr;</a>
+        </div>
+        {% include latest_posts.liquid %}
+      </section>
     {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
-      </h2>
-      {% include selected_papers.liquid %}
+      <section class="editorial-section">
+        <div class="section-heading">
+          <div class="section-heading-group">
+            <h2><a href="{{ '/publications/' | relative_url }}">Publications</a></h2>
+            <span class="section-meta">5 Conferences &middot; 3 arXiv Preprints &middot; All First-Author</span>
+          </div>
+          <a class="section-more" href="{{ '/publications/' | relative_url }}">Search &amp; archive &rarr;</a>
+        </div>
+        {% include selected_papers.liquid %}
+      </section>
     {% endif %}
 
     <!-- Social -->
     {% if page.social %}
       <div class="social">
         <div class="contact-icons">{% social_links %}</div>
-
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>
     {% endif %}

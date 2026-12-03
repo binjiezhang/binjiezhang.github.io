@@ -3,7 +3,7 @@ layout: page
 title: Task-Agnostic Compatible Adapter (TaCA)
 description: Upgrade visual foundation models without retraining downstream tasks.
 img: assets/img/taca.png
-importance: 4
+importance: 5
 category: research
 related_publications: false
 ---

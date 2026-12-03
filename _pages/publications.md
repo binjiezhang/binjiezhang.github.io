@@ -2,9 +2,7 @@
 layout: page
 permalink: "/publications/"
 title: publications
-description:
-  Conference publications, preprints, and current submissions. (* denotes
-  first or co-first author; submissions are explicitly marked under review.)
+description: Published conference papers and public arXiv preprints (all first-author).
 nav: true
 nav_order: 2
 ---
